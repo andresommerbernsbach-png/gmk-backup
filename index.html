@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<!-- GMK-Backup Webseite V1.0 - 07.12.2026 -->
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="GMK-Backup - Private Home Assistant Datensicherung">
+
+    <title>GMK-Backup</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000000;
+            color: #ffc27e;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 25px;
+            line-height: 1.7;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        header, section, footer {
+            background: #000000;
+            border: 2px solid #d69a62;
+            border-radius: 22px;
+            box-shadow:
+                0 0 12px #d69a6280,
+                inset 0 0 6px #d69a6215;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        header, footer {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 38px;
+            margin: 10px 0;
+        }
+
+        h2 {
+            color: #ffc27e;
+            border-bottom: 1px solid #d69a62;
+            padding-bottom: 10px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        nav a {
+            display: block;
+            padding: 12px 20px;
+            border: 1px solid #d69a62;
+            border-radius: 12px;
+            color: #ffc27e;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        nav a:hover {
+            background: #d69a62;
+            color: #000000;
+        }
+
+        a {
+            color: #ffc27e;
+        }
+
+        .symbol {
+            font-size: 60px;
+        }
+
+        .subtitle {
+            font-size: 20px;
+        }
+
+        .status {
+            color: #65cf83;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+            header, section, footer {
+                padding: 18px;
+            }
+
+            nav a {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <header>
+        <div class="symbol">🛡️</div>
+
+        <h1>GMK-Backup</h1>
+
+        <p class="subtitle">
+            Private Home Assistant Datensicherung
+        </p>
+
+        <p>
+            Private Home Assistant Backup Solution
+        </p>
+
+        <p class="status">
+            Privates, nicht kommerzielles Projekt
+        </p>
+
+        <nav>
+            <a href="#projekt">
+                Über GMK-Backup
+            </a>
+
+            <a href="privacy.html">
+                Datenschutzerklärung
+            </a>
+
+            <a href="terms.html">
+                Nutzungsbedingungen
+            </a>
+        </nav>
+    </header>
+
+    <section id="projekt">
+
+        <h2>🏠 Über GMK-Backup</h2>
+
+        <p>
+            GMK-Backup ist eine private Anwendung zur
+            automatisierten Datensicherung einer persönlichen
+            Home Assistant Installation.
+        </p>
+
+        <p>
+            Das Projekt dient der Sicherung und Wiederherstellung
+            der eigenen Smart-Home-Umgebung.
+        </p>
+
+        <p>
+            Die Anwendung ist ausschließlich für den
+            persönlichen Gebrauch des Betreibers vorgesehen
+            und wird nicht als öffentlicher Dienst angeboten.
+        </p>
+
+    </section>
+
+    <section>
+
+        <h2>💾 Funktionen</h2>
+
+        <ul>
+            <li>Automatisierte lokale Datensicherung</li>
+            <li>Verschlüsselte Cloud-Datensicherung</li>
+            <li>Überprüfung der Sicherungsintegrität</li>
+            <li>Wiederherstellung gesicherter Daten</li>
+            <li>Überwachung der Sicherungsvorgänge</li>
+        </ul>
+
+    </section>
+
+    <section>
+
+        <h2>☁️ Verwendung von Google Drive</h2>
+
+        <p>
+            GMK-Backup verwendet die Google Drive API,
+            um verschlüsselte Sicherungsdateien im eigenen
+            Google-Drive-Konto des Betreibers zu speichern,
+            zu überprüfen, abzurufen und im Rahmen der
+            Aufbewahrungsregeln zu verwalten.
+        </p>
+
+        <p>
+            Der Zugriff erfolgt über eine vom Betreiber
+            autorisierte OAuth-2.0-Verbindung.
+        </p>
+
+        <p>
+            Google Drive wird ausschließlich zur privaten
+            Datensicherung verwendet. Es findet kein Verkauf
+            von Google-Nutzerdaten statt.
+        </p>
+
+    </section>
+
+    <section>
+
+        <h2>🔒 Datenschutz und Sicherheit</h2>
+
+        <p>
+            Sicherungsarchive werden vor der Übertragung
+            zu Google Drive lokal verschlüsselt.
+        </p>
+
+        <p>
+            Diese Informationswebseite enthält keine
+            Sicherungsdateien, Zugangsdaten oder
+            privaten Systemkonfigurationen.
+        </p>
+
+        <p>
+            Weitere Informationen befinden sich in der
+            <a href="privacy.html">Datenschutzerklärung</a>.
+        </p>
+
+    </section>
+
+    <footer>
+
+        <p>
+            GMK-Backup &copy; 2026
+        </p>
+
+        <p>
+            Privates und nicht kommerzielles Projekt
+        </p>
+
+        <p>
+            <a href="privacy.html">Datenschutz</a>
+            &nbsp; | &nbsp;
+            <a href="terms.html">Nutzungsbedingungen</a>
+        </p>
+
+        <small>Webseite Version 1.0</small>
+
+    </footer>
+
+</main>
+
+</body>
+</html>
